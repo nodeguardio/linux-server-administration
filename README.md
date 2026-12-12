@@ -15,14 +15,15 @@ This repository covers essential Linux server administration topics, including:
 - Server troubleshooting and maintenance
 
 
-- ## Available Guides
+## Available Guides
 
 Explore our Linux server administration resources:
 
-1. [Ubuntu VPS Setup Guide](guides/ubuntu-vps-setup.md)
-2. [Nginx Installation on Ubuntu](guides/nginx-installation.md)
-3. [Linux Server Security](guides/linux-server-security.md)
-4. [Linux Server Monitoring](guides/server-monitoring.md)
+1. [Linux Server Basics](https://github.com/nodeguardio/linux-server-administration/blob/main/guides/linux-server-basics.md)
+2. [Ubuntu VPS Setup Guide](https://github.com/nodeguardio/linux-server-administration/blob/main/guides/ubuntu-vps-setup.md)
+3. [Nginx Installation on Ubuntu](https://github.com/nodeguardio/linux-server-administration/blob/main/guides/nginx-installation.md)
+4. [Linux Server Security](https://github.com/nodeguardio/linux-server-administration/blob/main/guides/linux-server-security.md)
+5. [Linux Server Monitoring](https://github.com/nodeguardio/linux-server-administration/blob/main/guides/server-monitoring.md)
 
 ## Additional Resources
 
