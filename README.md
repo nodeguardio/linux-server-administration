@@ -4,6 +4,16 @@ Welcome to the NodeGuard Linux Server Administration repository.
 
 This repository is a collection of practical educational resources designed to help developers, system administrators, and Linux beginners understand and manage Linux servers.
 
+## Topics Covered
+
+This repository covers essential Linux server administration topics, including:
+
+- Ubuntu VPS setup and configuration
+- Nginx installation and web server management
+- Linux server security and hardening
+- CPU, RAM, disk, and network monitoring
+- Server troubleshooting and maintenance
+
 
 - ## Available Guides
 
